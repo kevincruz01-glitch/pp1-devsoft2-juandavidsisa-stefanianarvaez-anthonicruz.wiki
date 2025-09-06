@@ -1,4 +1,7 @@
 Welcome to the pp1-devsoft2-juandavidsisa-stefanianarvaez-anthonicruz wiki!
+
+
+guerrileros
 # 📌 Sistema de Monitoreo Remoto - Documentación de Requisitos
 
 ## 1. Requerimientos Funcionales (RF)
