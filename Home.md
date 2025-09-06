@@ -123,6 +123,8 @@ Welcome to the pp1-devsoft2-juandavidsisa-stefanianarvaez-anthonicruz wiki!
   - Auditoría  
   - Gestión de operadores  
 
+<img width="432" height="246" alt="trabajo" src="https://github.com/user-attachments/assets/4942d284-0c7a-45c8-b7ed-c022384ab6bc" />
+
 
 grupo 
 juan david sisa id:407452
