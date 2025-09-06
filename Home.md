@@ -122,4 +122,9 @@ Welcome to the pp1-devsoft2-juandavidsisa-stefanianarvaez-anthonicruz wiki!
   - Analítica predictiva  
   - Auditoría  
   - Gestión de operadores  
-![alt](url)
+
+
+grupo 
+juan david sisa id:407452
+anthoni cruz id:406969
+sthefania narvaez id:407492
